@@ -181,8 +181,8 @@ nav: false
   /* ---------- WHO'S BEHIND THIS ---------- */
   .behind{padding:64px 0 56px;text-align:center;}
   .behind h2{font-size:clamp(2.2rem,5vw,3rem);transform:rotate(-1deg);margin-bottom:24px;}
-  .mtc-logo img{height:72px;display:inline-block;}
-  .mtc-logo{margin-bottom:8px;}
+  .org-logo img{height:72px;display:inline-block;}
+  .org-logo{margin-bottom:8px;}
   .supporters{margin-top:44px;}
   .supporters h3{
     font-size:.85rem;font-weight:700;letter-spacing:.12em;
@@ -264,7 +264,7 @@ nav: false
   "location": {"@type": "VirtualLocation", "url": "https://mathsweek.au"},
   "description": "Five days of free, zero-prep maths challenges for every K–12 classroom in Australia.",
   "isAccessibleForFree": true,
-  "organizer": {"@type": "Organization", "name": "Maths Teacher Circles", "url": "https://www.mathsteachercircles.org/"},
+  "organizer": {"@type": "Organization", "name": "Maths for Australia"},
   "url": "https://mathsweek.au"
 }
 </script>
@@ -467,17 +467,16 @@ nav: false
   <div class="wrap">
     <h2>Brought to you by...</h2>
     <!-- ================================================================
-         MTC LOGO: save the red-icon + BLUE-text version of the MTC logo
-         as mtc-logo.png in the same folder as this page (or paste a full
-         URL once hosted). Use the blue-text version — this section has a
-         light cream background; the white-text version is for dark fills.
-         If the image can't be found, a text badge shows instead.
+         MATHS FOR AUSTRALIA LOGO: the full-colour horizontal logo from the
+         MFA logo pack (600 px wide PNG), saved in the same folder as this
+         page. Full colour is the right version here — this section has a
+         light cream background. If the image can't be found, a text badge
+         shows instead. No link yet: add an <a> around the image once MFA
+         has its own website.
          ================================================================ -->
-    <p class="mtc-logo">
-      <a href="https://www.mathsteachercircles.org/" target="_blank" rel="noopener">
-        <img loading="lazy" decoding="async" src="MTC_LogoOnLight_RGB-v2.png" alt="Maths Teacher Circles"
-             onerror="this.outerHTML='<span class=&quot;supporter&quot;>Maths Teacher Circles</span>'">
-      </a>
+    <p class="org-logo">
+      <img loading="lazy" decoding="async" src="maths-for-australia-logo-horizontal-full-colour-600px.png" alt="Maths for Australia"
+           onerror="this.outerHTML='<span class=&quot;supporter&quot;>Maths for Australia</span>'">
     </p>
 
     <div class="supporters">
@@ -516,15 +515,27 @@ nav: false
         <div class="amb">
           <img loading="lazy" decoding="async" src="michaela-epstein-v2.jpg" alt="Michaela Epstein">
           <div class="amb-name">Michaela Epstein</div>
-          <div class="amb-role">Founder, Maths Teacher Circles</div>
+          <div class="amb-role">Founder, Maths for Australia</div>
         </div>
       </div>
     </div>
 
     <div class="supporters">
-      <h3>Sponsors &amp; Supporters</h3>
+      <h3>Major Sponsor</h3>
+      <p class="org-logo">
+        <a href="https://www.mathsteachercircles.org/" target="_blank" rel="noopener">
+          <img loading="lazy" decoding="async" src="MTC_LogoOnLight_RGB-v2.png" alt="Maths Teacher Circles"
+               onerror="this.outerHTML='<span class=&quot;supporter&quot;>Maths Teacher Circles</span>'">
+        </a>
+      </p>
+      <p class="join-in">Want to help make Maths Week Australia big?
+      <a href="mailto:info@mathsweek.au?subject=Sponsoring%20Maths%20Week%20Australia">Become a sponsor →</a></p>
+    </div>
+
+    <div class="supporters">
+      <h3>Supporters</h3>
       <!-- ================================================================
-           ADDING A SPONSOR OR SUPPORTER:
+           ADDING A SUPPORTER:
            Text badge (no link):
              <span class="supporter">Organisation Name</span>
            Logo badge, LINKED to their website (opens in new tab):
@@ -545,8 +556,6 @@ nav: false
         <a class="supporter" href="https://mawainc.org.au/" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="Supporters/mawa.jpg" alt="The Mathematical Association of Western Australia"></a>
         <a class="supporter" href="https://qamt.qld.edu.au/" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="Supporters/qamt.png" alt="Queensland Association of Mathematics Teachers"></a>
       </div>
-      <p class="join-in">Want to help make Maths Week Australia big?
-      <a href="mailto:info@mathsweek.au?subject=Sponsoring%20Maths%20Week%20Australia">Become a sponsor →</a></p>
     </div>
 
     <div class="supporters">
@@ -613,7 +622,6 @@ nav: false
         <span class="supporter"><img loading="lazy" decoding="async" src="Schools/honeywood-primary-school.png" alt="Honeywood Primary School"></span>
         <span class="supporter"><img loading="lazy" decoding="async" src="Schools/tempe-primary-school.png" alt="Tempe Primary School"></span>
         <span class="supporter"><img loading="lazy" decoding="async" src="Schools/south-oakleigh-college.png" alt="South Oakleigh College"></span>
-      </div>
       </div>
     </div>
   </div>
